@@ -9,7 +9,7 @@ connectDB();
 app.use(
   cors({
     origin: [
-      "http://localhost:5173",
+      "https://digital-diary-mu.vercel.app",
       
     ],
     credentials: true,
